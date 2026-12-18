@@ -1,0 +1,653 @@
+macro "macro"
+	elem 
+		name = "CENTER+REP"
+		command = ".center"
+		is-disabled = false
+	elem 
+		name = "RETURN"
+		command = "OOC"
+		is-disabled = false
+	elem 
+		name = "SPACE"
+		command = "OOC"
+		is-disabled = false
+	elem 
+		name = "NORTHEAST+REP"
+		command = ".northeast"
+		is-disabled = false
+	elem 
+		name = "SOUTHEAST+REP"
+		command = ".southeast"
+		is-disabled = false
+	elem 
+		name = "SOUTHWEST+REP"
+		command = ".southwest"
+		is-disabled = false
+	elem 
+		name = "NORTHWEST+REP"
+		command = ".northwest"
+		is-disabled = false
+	elem 
+		name = "WEST+REP"
+		command = "FastWest"
+		is-disabled = false
+	elem 
+		name = "SHIFT+NORTH"
+		command = "Fly"
+		is-disabled = false
+	elem 
+		name = "NORTH+REP"
+		command = "FastNorth"
+		is-disabled = false
+	elem 
+		name = "EAST+REP"
+		command = "FastEast"
+		is-disabled = false
+	elem 
+		name = "SHIFT+SOUTH"
+		command = "Land"
+		is-disabled = false
+	elem 
+		name = "SOUTH+REP"
+		command = "FastSouth"
+		is-disabled = false
+	elem 
+		name = "SHIFT+1"
+		command = "transform"
+		is-disabled = false
+	elem 
+		name = "SHIFT+2"
+		command = "Transform-2"
+		is-disabled = false
+	elem 
+		name = "SHIFT+3"
+		command = "Transform-3"
+		is-disabled = false
+	elem 
+		name = "A"
+		command = "Power-Up"
+		is-disabled = false
+	elem 
+		name = "ALT+A"
+		command = "Revert"
+		is-disabled = false
+	elem 
+		name = "C"
+		command = "Credits"
+		is-disabled = false
+	elem 
+		name = "F"
+		command = "Punch"
+		is-disabled = false
+	elem 
+		name = "M"
+		command = "MOTD"
+		is-disabled = false
+	elem 
+		name = "O"
+		command = ".options"
+		is-disabled = false
+	elem 
+		name = "P"
+		command = ".screenshot"
+		is-disabled = false
+	elem 
+		name = "S"
+		command = "Kick"
+		is-disabled = false
+	elem 
+		name = "U"
+		command = "Updates"
+		is-disabled = false
+	elem 
+		name = "W"
+		command = "Who"
+		is-disabled = false
+
+
+menu "menu"
+	elem 
+		name = "&File"
+		command = ""
+		category = ""
+		is-checked = false
+		can-check = false
+		group = ""
+		is-disabled = false
+		saved-params = "is-checked"
+	elem 
+		name = "Options and Messages"
+		command = ".options"
+		category = "&File"
+		is-checked = false
+		can-check = false
+		group = ""
+		is-disabled = false
+		saved-params = "is-checked"
+	elem 
+		name = "Save"
+		command = "Save"
+		category = "&File"
+		is-checked = false
+		can-check = false
+		group = ""
+		is-disabled = false
+		saved-params = "is-checked"
+	elem 
+		name = "Quit"
+		command = ".quit"
+		category = "&File"
+		is-checked = false
+		can-check = false
+		group = ""
+		is-disabled = false
+		saved-params = "is-checked"
+	elem 
+		name = "View"
+		command = ""
+		category = ""
+		is-checked = false
+		can-check = false
+		group = ""
+		is-disabled = false
+		saved-params = "is-checked"
+	elem 
+		name = "Players"
+		command = "Who"
+		category = "View"
+		is-checked = false
+		can-check = false
+		group = ""
+		is-disabled = false
+		saved-params = "is-checked"
+	elem 
+		name = "Credits"
+		command = "Credits"
+		category = "View"
+		is-checked = false
+		can-check = false
+		group = ""
+		is-disabled = false
+		saved-params = "is-checked"
+	elem 
+		name = "Forums"
+		command = "http://byond.com/members/whymet21/forum"
+		category = "View"
+		is-checked = false
+		can-check = false
+		group = ""
+		is-disabled = false
+		saved-params = "is-checked"
+	elem 
+		name = "MOTD"
+		command = "MOTD"
+		category = "View"
+		is-checked = false
+		can-check = false
+		group = ""
+		is-disabled = false
+		saved-params = "is-checked"
+	elem 
+		name = "Updates"
+		command = "Updates"
+		category = "View"
+		is-checked = false
+		can-check = false
+		group = ""
+		is-disabled = false
+		saved-params = "is-checked"
+
+
+window "MainMedal"
+	elem "MainMedal"
+		type = MAIN
+		pos = 281,0
+		size = 242x73
+		anchor1 = none
+		anchor2 = none
+		font-family = ""
+		font-size = 0
+		font-style = ""
+		text-color = #000000
+		background-color = #000080
+		is-visible = false
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = none
+		drop-zone = false
+		right-click = false
+		saved-params = "pos;size;is-minimized;is-maximized"
+		title = ""
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		is-pane = false
+		is-minimized = false
+		is-maximized = false
+		can-scroll = none
+		icon = ""
+		image = ""
+		image-mode = stretch
+		keep-aspect = false
+		transparent-color = none
+		alpha = 255
+		macro = ""
+		menu = ""
+		on-close = ""
+	elem "label3"
+		type = LABEL
+		pos = 3,43
+		size = 235x20
+		anchor1 = none
+		anchor2 = none
+		font-family = "Comic Sans MS"
+		font-size = 12
+		font-style = "bold"
+		text-color = #000080
+		background-color = #ff8000
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = none
+		drop-zone = false
+		right-click = false
+		saved-params = ""
+		text = "! Been There, Done That !"
+		image = ""
+		image-mode = center
+		keep-aspect = false
+		align = center
+		text-wrap = false
+	elem "label2"
+		type = LABEL
+		pos = 5,9
+		size = 227x20
+		anchor1 = none
+		anchor2 = none
+		font-family = "Comic Sans MS"
+		font-size = 12
+		font-style = "bold"
+		text-color = #ff8000
+		background-color = #000080
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = none
+		drop-zone = false
+		right-click = false
+		saved-params = ""
+		text = "! You Earned a Medal !"
+		image = ""
+		image-mode = center
+		keep-aspect = false
+		align = center
+		text-wrap = true
+
+window "MainWindow"
+	elem "MainWindow"
+		type = MAIN
+		pos = 0,0
+		size = 1016x684
+		anchor1 = none
+		anchor2 = none
+		font-family = ""
+		font-size = 0
+		font-style = ""
+		text-color = #000000
+		background-color = #000040
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = true
+		border = none
+		drop-zone = false
+		right-click = false
+		saved-params = "pos;size;is-minimized;is-maximized"
+		title = "Ultimate Legacy"
+		titlebar = true
+		statusbar = false
+		can-close = true
+		can-minimize = true
+		can-resize = true
+		is-pane = false
+		is-minimized = false
+		is-maximized = false
+		can-scroll = none
+		icon = 'DBZBall.dmi'
+		image = ""
+		image-mode = stretch
+		keep-aspect = false
+		transparent-color = none
+		alpha = 255
+		macro = "macro"
+		menu = "menu"
+		on-close = ""
+	elem "label1"
+		type = LABEL
+		pos = 1,654
+		size = 584x35
+		anchor1 = 0,95
+		anchor2 = 58,100
+		font-family = "Comic Sans MS"
+		font-size = 12
+		font-style = "bold"
+		text-color = #ff8000
+		background-color = #000040
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = sunken
+		drop-zone = false
+		right-click = false
+		saved-params = ""
+		text = "Press Enter or Space to Chat"
+		image = ""
+		image-mode = center
+		keep-aspect = false
+		align = center
+		text-wrap = false
+	elem "output1"
+		type = OUTPUT
+		pos = 586,222
+		size = 430x469
+		anchor1 = 58,32
+		anchor2 = 100,100
+		font-family = "Arial"
+		font-size = 10
+		font-style = ""
+		text-color = #000000
+		background-color = #fde6b9
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = true
+		border = sunken
+		drop-zone = false
+		right-click = false
+		saved-params = "max-lines"
+		link-color = #0000ff
+		visited-color = #ff00ff
+		style = ""
+		enable-http-images = false
+		max-lines = 1000
+		image = ""
+	elem "info1"
+		type = INFO
+		pos = 587,1
+		size = 423x222
+		anchor1 = 58,0
+		anchor2 = 99,32
+		font-family = "Comic Sans MS"
+		font-size = 9
+		font-style = ""
+		text-color = #ff8000
+		background-color = #000040
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = sunken
+		drop-zone = true
+		right-click = false
+		saved-params = ""
+		highlight-color = #00ff00
+		tab-text-color = #ff8000
+		tab-background-color = #000040
+		tab-font-family = "Comic Sans MS"
+		tab-font-size = 12
+		tab-font-style = "bold"
+		allow-html = true
+		multi-line = true
+		on-show = ""
+		on-hide = ""
+		on-tab = ""
+	elem "map1"
+		type = MAP
+		pos = 0,0
+		size = 586x653
+		anchor1 = 0,0
+		anchor2 = 58,94
+		font-family = ""
+		font-size = 0
+		font-style = ""
+		text-color = #000000
+		background-color = none
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = sunken
+		drop-zone = true
+		right-click = false
+		saved-params = "icon-size"
+		icon-size = 32
+		text-mode = false
+		on-show = ""
+		on-hide = ""
+
+window "SecondMedal"
+	elem "SecondMedal"
+		type = MAIN
+		pos = 281,0
+		size = 233x120
+		anchor1 = none
+		anchor2 = none
+		font-family = ""
+		font-size = 0
+		font-style = ""
+		text-color = #000000
+		background-color = #000080
+		is-visible = false
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = none
+		drop-zone = false
+		right-click = false
+		saved-params = "pos;size;is-minimized;is-maximized"
+		title = ""
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		is-pane = false
+		is-minimized = false
+		is-maximized = false
+		can-scroll = none
+		icon = ""
+		image = ""
+		image-mode = stretch
+		keep-aspect = false
+		transparent-color = none
+		alpha = 255
+		macro = ""
+		menu = ""
+		on-close = ""
+	elem "label5"
+		type = LABEL
+		pos = 6,88
+		size = 227x20
+		anchor1 = none
+		anchor2 = none
+		font-family = "Comic Sans MS"
+		font-size = 12
+		font-style = "bold"
+		text-color = #000080
+		background-color = #ff8000
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = none
+		drop-zone = false
+		right-click = false
+		saved-params = ""
+		text = "! BYOND Member Medal !"
+		image = ""
+		image-mode = center
+		keep-aspect = false
+		align = center
+		text-wrap = false
+	elem "label4"
+		type = LABEL
+		pos = 7,11
+		size = 213x42
+		anchor1 = none
+		anchor2 = none
+		font-family = "Comic Sans MS"
+		font-size = 12
+		font-style = "bold"
+		text-color = #ff8000
+		background-color = #000080
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = none
+		drop-zone = false
+		right-click = false
+		saved-params = ""
+		text = "! You Earned a Second Medal !"
+		image = ""
+		image-mode = center
+		keep-aspect = false
+		align = center
+		text-wrap = true
+
+window "update"
+	elem "update"
+		type = MAIN
+		pos = 281,0
+		size = 711x578
+		anchor1 = none
+		anchor2 = none
+		font-family = ""
+		font-size = 0
+		font-style = ""
+		text-color = #000000
+		background-color = none
+		is-visible = false
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = none
+		drop-zone = false
+		right-click = false
+		saved-params = "pos;size;is-minimized;is-maximized"
+		title = ""
+		titlebar = true
+		statusbar = false
+		can-close = true
+		can-minimize = true
+		can-resize = true
+		is-pane = false
+		is-minimized = false
+		is-maximized = false
+		can-scroll = none
+		icon = ""
+		image = ""
+		image-mode = stretch
+		keep-aspect = false
+		transparent-color = none
+		alpha = 255
+		macro = ""
+		menu = ""
+		on-close = ""
+	elem "browser1"
+		type = BROWSER
+		pos = 0,0
+		size = 711x578
+		anchor1 = 0,0
+		anchor2 = 100,100
+		font-family = ""
+		font-size = 0
+		font-style = ""
+		text-color = #000000
+		background-color = none
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = sunken
+		drop-zone = false
+		right-click = false
+		saved-params = ""
+		show-history = false
+		show-url = false
+		auto-format = true
+		use-title = false
+		on-show = ""
+		on-hide = ""
+
+window "window1"
+	elem "window1"
+		type = MAIN
+		pos = 373,173
+		size = 808x320
+		anchor1 = none
+		anchor2 = none
+		font-family = ""
+		font-size = 0
+		font-style = ""
+		text-color = #000000
+		background-color = #000000
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = none
+		drop-zone = false
+		right-click = false
+		saved-params = "pos;size;is-minimized;is-maximized"
+		title = "Dragon Ball Z Gaming Advertisements"
+		titlebar = true
+		statusbar = true
+		can-close = true
+		can-minimize = true
+		can-resize = true
+		is-pane = false
+		is-minimized = false
+		is-maximized = false
+		can-scroll = none
+		icon = 'C:\\Documents and Settings\\wtrbooger\\Desktop\\skin icon.dmi'
+		image = ""
+		image-mode = stretch
+		keep-aspect = false
+		transparent-color = none
+		alpha = 255
+		macro = ""
+		menu = ""
+		on-close = ""
+	elem "label6"
+		type = LABEL
+		pos = 8,-144
+		size = 792x456
+		anchor1 = 1,0
+		anchor2 = 99,98
+		font-family = "sans-serif"
+		font-size = 0
+		font-style = ""
+		text-color = #ff0000
+		background-color = #000000
+		is-visible = true
+		is-disabled = false
+		is-transparent = false
+		is-default = false
+		border = sunken
+		drop-zone = false
+		right-click = false
+		saved-params = ""
+		text = "                                                                                                                                                                                                                                             \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n                                                                      \n\n\nThis bad ass new dbz game coming soon to byond will be the best out of any dbz game you've every seen on byond. It will be released \naround next year. So stick around to find out how Bad ass it is!.\n Ofcourse the game is being made from scratch and will take some time to finish. This game belongs to the\n owner of Worlds Mightiest the game you are playing now. This is only my cool rip i customize for players and my enjoyment, anyways.\n To see this games HUB visit\n \nhttp://www.byond.com/games/DBKOTeam/DragonBallKaiOnline\n\nMake sure you add it to your favorites for ranking purposes. Believe me the best dbz game on byond will be one oif your favorites.\nYou think Dragon Ball Online 2 is bad. Wait till you see Dragon Ball Kai Online!\n                                                                                                                                                                                                                           "
+		image = 'C:\\Documents and Settings\\GrimmJow Jeager Jeaq\\Desktop\\Dragon Ball Kai Worlds Mightiest II2\\1.PNG'
+		image-mode = center
+		keep-aspect = false
+		align = center
+		text-wrap = false
+

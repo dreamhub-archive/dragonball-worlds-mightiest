@@ -1,0 +1,72 @@
+// DM environment file for wtrbooger.DragonballGTWorldsMightiest: skin.dme
+
+// BEGIN_INTERNALS
+/*
+FILE: skin.dme
+DIR:
+MAP_ICON_TYPE: 0
+AUTO_FILE_DIR: ON
+*/
+// END_INTERNALS
+
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+#define FILE_DIR "DA.AdminSystem"
+#define FILE_DIR "AWorlds Mightiest.Source"
+#define FILE_DIR "AWorlds Mightiest.Source/Guild"
+#define FILE_DIR "AWorlds Mightiest.Source/Passages"
+#define FILE_DIR "backup"
+#define FILE_DIR "DbkaiTurfs"
+#define FILE_DIR "Dragon Fist"
+#define FILE_DIR "Dragon Race"
+#define FILE_DIR "New Turfs"
+#define FILE_DIR "NewIcons"
+#define FILE_DIR "Original Turfs"
+#define FILE_DIR "Turfs"
+// END_FILE_DIR
+
+// BEGIN_INCLUDE
+#include "Unknown Revert.dm"
+#include "Unknown Transformation.dm"
+#include "Vanishing Ball Overlay.dm"
+#include "Vanishing Ball.dm"
+#include "Vegeta.dm"
+#include "Vegito.dm"
+#include "Videl.dm"
+#include "Warrior's Path.dm"
+#include "Waterfall.dm"
+#include "Weighted Ankle Band.dm"
+#include "Weighted Ankle Sales.dm"
+#include "Weighted Arm Band.dm"
+#include "Weighted Arm Sales.dm"
+#include "Weighted Armor.dm"
+#include "Weighted Cape Sales.dm"
+#include "Weighted Capes.dm"
+#include "Weighted Gi Sales.dm"
+#include "Weighted Gi.dm"
+#include "Weighted Leg Bans.dm"
+#include "Weighted Leg Sales.dm"
+#include "Weighted Turben Sales.dm"
+#include "Weighted Turben.dm"
+#include "Weighted Wrist Bands.dm"
+#include "Weighted Wrist Sales.dm"
+#include "Whisper.dm"
+#include "White Saibaman.dm"
+#include "Who.dm"
+#include "Wolf Fang Fist.dm"
+#include "World Scan.dm"
+#include "Wraith of Frieza.dm"
+#include "x10 Kamehameha.dm"
+#include "x100 Kamehameha.dm"
+#include "x1000 Kamehameha.dm"
+#include "Yadrat Goku.dm"
+#include "Yadrat King.dm"
+#include "Yadrat.dm"
+#include "Yamcha.dm"
+#include "Z-Sword Object.dm"
+#include "Z-Sword Quest.dm"
+#include "Zanzoken.dm"
+// END_INCLUDE
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES
