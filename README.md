@@ -20,7 +20,7 @@ Its interface is built out of styled HTML rather than BYOND's panels — the sou
 | **Contents** | 548 source files · 17 maps · 868 icon sheets · 53 sounds |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/dragonball-worlds-mightiest
+https://atomixentertainment.org/dragonball-worlds-mightiest
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
